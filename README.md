@@ -1,4 +1,5 @@
-# PromptFlow — Save Prompts Locally. Reuse Them Anywhere.
+# ![PromptFlow icon](icons/32.png) PromptFlow 
+## Save Prompts Locally. Reuse Them Anywhere.
 
 Everything is saved locally in your Chrome, so your prompts stay private, fast, and always under your control.
 
@@ -11,6 +12,9 @@ It is built for people who rely on repeatable prompts every day: creators, marke
 ![PromptFlow popup preview](assets/preview_popup.png)
 
 ![PromptFlow options preview](assets/preview_options.png)
+
+
+
 
 ## What PromptFlow Does
 
