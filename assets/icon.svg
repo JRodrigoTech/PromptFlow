@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" xmlns:bx="https://boxy-svg.com">
+  <defs>
+    <bx:export>
+      <bx:file format="svg"/>
+    </bx:export>
+  </defs>
+  <rect x="0.888" y="1.99" width="14.088" height="11.91" style="fill-rule: nonzero; fill: rgb(255, 255, 255);"/>
+  <path d="M 0 2.75 C 0 1.784 0.784 1 1.75 1 L 14.25 1 C 15.216 1 16 1.784 16 2.75 L 16 13.25 C 16 14.216 15.216 15 14.25 15 L 1.75 15 C 0.784 15 0 14.216 0 13.25 L 0 2.75 Z M 1.75 2.5 C 1.612 2.5 1.5 2.612 1.5 2.75 L 1.5 13.25 C 1.5 13.388 1.612 13.5 1.75 13.5 L 14.25 13.5 C 14.388 13.5 14.5 13.388 14.5 13.25 L 14.5 2.75 C 14.5 2.612 14.388 2.5 14.25 2.5 L 1.75 2.5 Z"/>
+  <text style="font-family: Arial, sans-serif; font-size: 9.6px; white-space: pre;" y="-0.273" x="-0.145"><tspan style="font-weight: 700; font-size: 8.3px; word-spacing: 0px;" x="2.394" y="10.965">//</tspan><tspan style="font-size: 8.3px; word-spacing: 0px;">...</tspan></text>
+</svg>

@@ -1,0 +1,332 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.page {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: 28px;
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 18px;
+}
+
+p {
+  margin: 0;
+  color: #4b5563;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.stack-column,
+.form-stack,
+.search-tools,
+.prompt-list,
+.context {
+  display: grid;
+}
+
+.stack-column {
+  gap: 16px;
+}
+
+.form-stack {
+  gap: 12px;
+}
+
+.search-tools {
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.prompt-list {
+  gap: 10px;
+}
+
+.panel,
+.status-panel {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(17, 24, 39, 0.06);
+}
+
+.panel-body {
+  padding: 18px;
+}
+
+.status-panel {
+  display: none;
+}
+
+.status-panel.visible {
+  display: block;
+}
+
+.panel-title {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+  background: #ffffff;
+  color: #111827;
+}
+
+textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+#shortcutDescription {
+  min-height: 88px;
+}
+
+.shortcut-input {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  align-items: stretch;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.shortcut-input span {
+  display: grid;
+  place-items: center;
+  border-right: 1px solid #e5e7eb;
+  background: #f9fafb;
+  color: #6b7280;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 14px;
+}
+
+.shortcut-input input {
+  border: 0;
+  border-radius: 0;
+}
+
+.shortcut-input input:focus {
+  outline: none;
+}
+
+.helper,
+.muted {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.button-row,
+.import-export-actions,
+.shortcut-header,
+.shortcut-actions,
+.tag-cloud-row,
+.tag-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.shortcut-header {
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button-primary {
+  background: #111827;
+  color: #ffffff;
+}
+
+.button-secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.button-danger {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.import-export-actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+}
+
+.status {
+  font-size: 13px;
+}
+
+.status.error {
+  color: #991b1b;
+}
+
+.status.success {
+  color: #065f46;
+}
+
+.tag-cloud {
+  display: grid;
+  gap: 8px;
+}
+
+.tag-filter,
+.item-tag {
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.tag-filter {
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tag-filter.active {
+  background: #111827;
+  border-color: #111827;
+  color: #ffffff;
+}
+
+.tag-filter.clear {
+  background: #fff7ed;
+  border-color: #fdba74;
+  color: #9a3412;
+}
+
+.tag-cloud-empty {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.shortcut-card {
+  display: grid;
+  gap: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px;
+  background: #ffffff;
+}
+
+.chip {
+  display: inline-block;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+}
+
+.context {
+  gap: 4px;
+}
+
+.description {
+  color: #374151;
+  font-size: 13px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+.prompt {
+  color: #1f2937;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.prompt-actions {
+  margin-top: 2px;
+}
+
+.link-button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #111827;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.item-tag {
+  padding: 4px 8px;
+  color: #374151;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .import-export-actions {
+    grid-template-columns: 1fr;
+  }
+}

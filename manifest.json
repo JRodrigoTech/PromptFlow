@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "PromptFlow - Save Prompts Locally. Reuse Them Anywhere.",
+  "short_name": "PromptFlow",
+  "version": "0.3.4",
+  "description": "Save prompts locally in Chrome and reuse them anywhere using //... to invoke them.",
+  "action": {
+    "default_title": "PromptFlow",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png"
+    }
+  },
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/content/dom-utils.js",
+        "src/content/suggestion-overlay.js",
+        "src/content/prompt-inserter.js",
+        "src/content/content-controller.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "options_page": "src/options/options.html",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/page/editor-runtime.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

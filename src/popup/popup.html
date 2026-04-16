@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PromptFlow</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup-shell">
+    <section class="summary-card">
+      <h1>PromptFlow</h1>
+      <p>Save prompts locally in Chrome and insert them anywhere with <strong>//</strong> shortcuts.</p>
+      <div class="actions">
+        <button class="primary-button" id="openOptions" type="button">Manage Prompts</button>
+      </div>
+    </section>
+
+    <section class="shortcut-list" id="list" aria-label="Saved shortcuts"></section>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

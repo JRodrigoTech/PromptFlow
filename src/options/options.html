@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PromptFlow</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <h1>PromptFlow — Save Prompts Locally. Reuse Them Anywhere.</h1>
+      <p>Everything is saved locally in your Chrome, so your prompts stay private, fast, and always under your control.</p>
+    </header>
+
+    <section class="layout">
+      <div class="stack-column">
+        <section class="panel" aria-label="Prompt editor">
+          <div class="panel-body form-stack">
+            <div class="field">
+              <label for="shortcutKey">Shortcut</label>
+              <div class="shortcut-input">
+                <span>//</span>
+                <input id="shortcutKey" placeholder="intro" autocomplete="off" autocapitalize="off" spellcheck="false">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="shortcutDescription">Description</label>
+              <textarea id="shortcutDescription" placeholder="Add context for this prompt. This text is never inserted."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="shortcutTags">Tags</label>
+              <input id="shortcutTags" placeholder="marketing, email, support" autocomplete="off" spellcheck="false">
+              <p class="helper">Use commas to separate tags.</p>
+            </div>
+
+            <div class="field">
+              <label for="shortcutPrompt">Prompt</label>
+              <textarea id="shortcutPrompt" placeholder="The prompt that will be inserted when you type //intro"></textarea>
+            </div>
+
+            <div class="button-row">
+              <button class="button button-primary" id="saveBtn" type="button">Save</button>
+              <button class="button button-secondary" id="resetBtn" type="button">Clear</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" aria-label="Import and export">
+          <div class="panel-body form-stack">
+            <div class="panel-title">
+              <h2>Import and export</h2>
+              <p>Back up your library or move prompts between Chrome profiles with a JSON file.</p>
+            </div>
+
+            <div class="field">
+              <label for="importMode">When importing</label>
+              <select id="importMode">
+                <option value="merge_update">Keep current prompts and update matching shortcuts</option>
+                <option value="add_new">Keep current prompts and add only new shortcuts</option>
+                <option value="replace_all">Delete current prompts and import only this file</option>
+              </select>
+            </div>
+
+            <div class="import-export-actions">
+              <button class="button button-secondary" id="exportBtn" type="button">Export JSON</button>
+              <button class="button button-secondary" id="importBtn" type="button">Import JSON</button>
+            </div>
+
+            <input id="fileInput" type="file" accept="application/json" hidden>
+          </div>
+        </section>
+
+        <section class="status-panel" id="statusCard" aria-live="polite">
+          <div class="panel-body">
+            <div class="status" id="status"></div>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <div class="panel-body">
+          <div class="search-tools">
+            <input id="searchInput" placeholder="Search shortcuts, descriptions, prompts, or tags...">
+            <div class="tag-cloud" id="tagCloud"></div>
+          </div>
+          <div class="prompt-list" id="shortcutList"></div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>
