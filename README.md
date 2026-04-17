@@ -78,6 +78,40 @@ Your prompts are stored in Chrome local storage. The extension does not require 
 
 ## Getting Started
 
-Load the extension in Chrome, open PromptFlow, create your first prompt, and start using `//` shortcuts wherever you write.
+Load the extension in Chrome, open PromptFlow, create your first prompt, and start using `//` shortcuts wherever you write. Keep typing to filter prompts by shortcut, description, prompt text, or tags.
 
 PromptFlow keeps the workflow simple: save once, reuse everywhere.
+
+## Menu Controls
+
+When the suggestion menu is open, you can navigate it with the keyboard or mouse.
+
+### Keyboard
+- Press `ArrowDown` to move to the next suggestion.
+- Press `ArrowUp` to move to the previous suggestion.
+- Press `Enter` to insert the selected prompt.
+- Press `Tab` to insert the selected prompt.
+- Press `Escape` to close the suggestion menu.
+
+### Mouse
+- Click a suggestion to insert it.
+- Click outside the menu to dismiss it.
+- When tag filters are available, click a tag to narrow the results.
+- Click an active tag chip to remove that filter.
+
+### Notes
+- The first matching suggestion is selected automatically.
+- Tag filters appear when there are more than 6 matching prompts, or when at least one tag filter is already active.
+- These are in-menu navigation controls, not global browser or system-wide keyboard shortcuts.
+
+## License
+
+PromptFlow is released under the MIT License.
+
+Copyright (c) 2026 J.Rodrigo (jrodrigotech) (jrodrigo.com)
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this software, provided that the copyright notice and permission notice are included in all copies or substantial portions of the software.
+
+This software is provided "as is", without warranty of any kind, express or implied, including but not limited to merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability arising from the software or its use.
+
+See `LICENSE.md` for the full license text.
